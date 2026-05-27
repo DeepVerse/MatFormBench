@@ -1,0 +1,927 @@
+{
+  "L1": {
+    "Dataset-1": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 61
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 315
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    },
+    "Dataset-2": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 310
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    },
+    "Dataset-3": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 67
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 288
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    },
+    "Dataset-4": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 300
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    },
+    "Dataset-5": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 260
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    },
+    "Dataset-6": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 64
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 250
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "L2": {
+    "Dataset-1": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 315
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-2": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 300
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-3": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 66
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 290
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 5.9
+        }
+      ]
+    },
+    "Dataset-4": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 280
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.5
+        }
+      ]
+    },
+    "Dataset-5": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 67
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 270
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.5
+        }
+      ]
+    },
+    "Dataset-6": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 67.5
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 265
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    }
+  },
+  "L3": {
+    "Dataset-1": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 59
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 305
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-2": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 61
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 295
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-3": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 285
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 5.8
+        }
+      ]
+    },
+    "Dataset-4": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 305
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    },
+    "Dataset-5": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 64
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 285
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    },
+    "Dataset-6": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 67
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 280
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    }
+  },
+  "L4": {
+    "Dataset-1": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 64
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 305
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    },
+    "Dataset-2": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 290
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    },
+    "Dataset-3": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 67
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 288
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.3
+        }
+      ]
+    },
+    "Dataset-4": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 310
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 7.0
+        }
+      ]
+    },
+    "Dataset-5": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 300
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 7.0
+        }
+      ]
+    },
+    "Dataset-6": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 66.5
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 298
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 7.0
+        }
+      ]
+    }
+  },
+  "L5": {
+    "Dataset-1": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 64
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 300
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-2": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 65
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 298
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-3": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 66
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 296
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.0
+        }
+      ]
+    },
+    "Dataset-4": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 62
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 305
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.8
+        }
+      ]
+    },
+    "Dataset-5": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 63
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 300
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.6
+        }
+      ]
+    },
+    "Dataset-6": {
+      "features": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15"
+      ],
+      "targets": [
+        {
+          "header": "y1",
+          "type": "greater",
+          "value": 64
+        },
+        {
+          "header": "y2",
+          "type": "less",
+          "value": 298
+        },
+        {
+          "header": "y3",
+          "type": "less",
+          "value": 6.5
+        }
+      ]
+    }
+  }
+}

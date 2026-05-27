@@ -1,0 +1,50 @@
+submission:
+  algo_name: LLM_Prior
+  author: anonymous
+  description: Standalone LLM-prior style inverse search; no external surrogate_model
+    or API call.
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: llm_prior_search
+    params:
+      n_samples: 2500
+      elite_frac: 0.3
+      keep_top: 512
+      annotation_neighbors: 5
+      random_state: 42
+  surrogate_model:
+    name: none
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 100
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: LLM_Prior
+  tags:
+    status: pending

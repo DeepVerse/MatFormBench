@@ -1,0 +1,66 @@
+submission:
+  algo_name: GLM_Direct_5
+  author: anonymous
+  description: GLM directly recommends five inverse-design candidates without Ridge/TabPFN
+    filtering.
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: glm_direct_5
+    params:
+      provider_name: GLM
+      api_key_env: ZAI_API_KEY
+      api_base_url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+      model: glm-5.1
+      n_final: 5
+      batch_size: 5
+      max_batches: 0
+      elite_frac: 0.3
+      include_elite_examples: 20
+      temperature: 0.6
+      top_p: 0.9
+      max_tokens: 4096
+      request_timeout: 180
+      max_retries: 2
+      retry_sleep: 2.0
+      use_response_format: false
+      candidate_dump_dir: outputs/glm_direct_5_candidates
+      random_state: 42
+  surrogate_model:
+    name: none
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 5
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: GLM_Direct_5
+  tags:
+    status: pending
+    provider: GLM
+    model: glm-5.1
+    method: pure_llm_direct_answer

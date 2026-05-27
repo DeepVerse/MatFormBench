@@ -1,0 +1,68 @@
+submission:
+  algo_name: DeepSeek_API_Prior
+  author: anonymous
+  description: DeepSeek generates 1000 inverse-design candidates; Ridge+TabPFN scorer
+    ranks them and returns top-5.
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: deepseek_api_prior
+    params:
+      api_key_env: DEEPSEEK_API_KEY
+      api_base_url: https://api.deepseek.com/v1/chat/completions
+      model: deepseek-chat
+      n_samples: 1000
+      batch_size: 100
+      max_batches: 30
+      keep_top: 1000
+      elite_frac: 0.3
+      include_elite_examples: 15
+      temperature: 0.85
+      top_p: 0.95
+      max_tokens: 8192
+      request_timeout: 120
+      max_retries: 3
+      retry_sleep: 2.0
+      allow_random_fallback: false
+      candidate_dump_dir: outputs/deepseek_api_prior_candidates
+      scorer_use_tabpfn: true
+      scorer_ridge_alpha: 1.0
+      scorer_ridge_weight: 0.5
+      scorer_tabpfn_weight: 0.5
+      tabpfn_device: cpu
+      random_state: 42
+  surrogate_model:
+    name: none
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 100
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: DeepSeek_API_Prior
+  tags:
+    status: pending

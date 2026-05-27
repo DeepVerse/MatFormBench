@@ -1,0 +1,52 @@
+submission:
+  algo_name: ACO_SVR
+  author: anonymous
+  description: ACO with SVR surrogate
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: ant_colony_optimization
+    params:
+      n_ants: 80
+      n_iterations: 200
+      evaporation_rate: 0.2
+      random_state: 42
+  surrogate_model:
+    name: svr
+    params:
+      kernel: linear
+      C: 10.0
+      epsilon: 0.01
+      gamma: scale
+evaluation:
+  recommend:
+    n_suggestions: 100
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: ACO_SVR_21
+  tags:
+    status: pending

@@ -1,0 +1,65 @@
+submission:
+  algo_name: VAE_IWAE
+  author: anonymous
+  description: Importance Weighted Autoencoder conditional generator; generates 1000
+    candidates and ranks with Ridge + TabPFN.
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: vae
+    params:
+      variant: iwae
+      n_generate: 1000
+      keep_top: 512
+      train_on_elite: true
+      elite_frac: 0.6
+      min_elite: 10
+      latent_dim: 8
+      hidden_dim: 64
+      epochs: 500
+      batch_size: 32
+      lr: 0.001
+      iwae_samples: 5
+      sample_scale: 1.0
+      device: cuda
+      scorer_use_tabpfn: true
+      scorer_ridge_alpha: 1.0
+      scorer_ridge_weight: 0.5
+      scorer_tabpfn_weight: 0.5
+      tabpfn_device: cuda
+      random_state: 42
+  surrogate_model:
+    name: none
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 100
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: VAE_IWAE
+  tags:
+    status: pending

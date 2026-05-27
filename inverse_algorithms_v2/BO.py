@@ -1,0 +1,12 @@
+from .standalone_generative import BayesianOptimizationInverseRecommender
+
+
+class BOInverseRecommender(BayesianOptimizationInverseRecommender):
+    def __init__(self, features, target, surrogate_params=None, objective_weights=None, random_state=42, **optimizer_params):
+        super().__init__(
+            features=features,
+            target=target,
+            optimizer_params=optimizer_params,
+            objective_weights=objective_weights,
+            random_state=random_state,
+        )

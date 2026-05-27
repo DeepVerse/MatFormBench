@@ -1,0 +1,65 @@
+submission:
+  algo_name: Kimi_Direct_5
+  author: anonymous
+  description: Kimi K2.5 directly recommends five inverse-design candidates without
+    Ridge/TabPFN filtering.
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: kimi_direct_5
+    params:
+      provider_name: Kimi
+      api_key_env: MOONSHOT_API_KEY
+      api_base_url: https://api.moonshot.cn/v1/chat/completions
+      model: kimi-k2.5
+      n_final: 5
+      batch_size: 5
+      max_batches: 0
+      include_elite_examples: 8
+      temperature: 1.0
+      top_p: 0.95
+      max_tokens: 2048
+      request_timeout: 180
+      max_retries: 4
+      retry_sleep: 5.0
+      allow_random_fallback: false
+      candidate_dump_dir: outputs/kimi_direct_5_candidates
+      random_state: 42
+  surrogate_model:
+    name: none
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 5
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: Kimi_Direct_5
+  tags:
+    status: pending
+    provider: Kimi
+    model: kimi-k2.5
+    method: pure_llm_direct_answer

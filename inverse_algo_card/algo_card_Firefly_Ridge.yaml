@@ -1,0 +1,50 @@
+submission:
+  algo_name: Firefly_Ridge
+  author: anonymous
+  description: Firefly with Ridge surrogate
+task:
+  level: L1
+  dataset: Dataset-1
+  split: train
+  design: lhs
+  seed: 42
+algorithm:
+  optimizer:
+    name: firefly_algorithm
+    params:
+      n_fireflies: 80
+      n_iterations: 200
+      alpha: 0.2
+      beta0: 1.0
+      gamma: 1.0
+      random_state: 42
+  surrogate_model:
+    name: ridge
+    params: {}
+evaluation:
+  recommend:
+    n_suggestions: 100
+    n_choose: 5
+  topk:
+    K: 5
+    n_rounds: 5
+    min_success: 5
+  dss:
+    count:
+    - 10
+    - 15
+    - 30
+    - 50
+    - 100
+output:
+  save_json: true
+  output_dir: outputs
+  file_name_rule: '{algo_name}_{level}_{dataset}.json'
+  overwrite: true
+mlflow:
+  enabled: false
+  tracking_uri: ''
+  experiment_name: public_release
+  run_name: Firefly_Ridge_21
+  tags:
+    status: pending

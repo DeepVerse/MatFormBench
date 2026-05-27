@@ -1,0 +1,73 @@
+{
+  "dim": 10,
+  "level": "L2",
+  "train_bounds": [
+    -1.0,
+    1.0
+  ],
+  "proposal_extension": 1.2,
+  "simplex_groups": [
+    {
+      "idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "min_component": 0.01
+    }
+  ],
+  "conditional_gates": [],
+  "failure_windows": {
+    "PRECIP": {
+      "idx": 2,
+      "low": -0.05,
+      "high": 0.1,
+      "thr": null
+    },
+    "GEL": {
+      "idx": 4,
+      "low": -1.0,
+      "high": 1.0,
+      "thr": 0.6
+    }
+  },
+  "n_batches": 5,
+  "batch_strength_bias": [
+    0.0,
+    0.6,
+    -0.4,
+    0.2,
+    -0.2
+  ],
+  "batch_visc_scale": [
+    1.0,
+    1.12,
+    1.18,
+    0.92,
+    1.06
+  ],
+  "objectives": [
+    "y1",
+    "y2",
+    "y3"
+  ],
+  "plugins": [
+    "sum_1_7_gate",
+    "near_gel_warn"
+  ],
+  "noise": {
+    "sigma_y1": 0.03,
+    "sigma_y2": 0.05,
+    "sigma_y3": 0.02,
+    "heteroscedastic": true
+  },
+  "censor_y2_low": null,
+  "censor_y2_high": null,
+  "index_map": {
+    "Temperature": 2,
+    "Catalyst": 4
+  }
+}
